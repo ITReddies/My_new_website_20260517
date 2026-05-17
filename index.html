@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Torsten Reddies – Webdesign & CSS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body class="lang-ready">
+
+<div class="progress-bar" id="progressBar"></div>
+
+<!-- HERO -->
+<section class="hero">
+  <nav>
+    <div class="nav-lang">
+      <button id="btnDE" class="active" onclick="setLang('de')">DE</button>
+      <button id="btnEN"               onclick="setLang('en')">EN</button>
+    </div>
+  </nav>
+  <div class="hero-bg-text" aria-hidden="true">CSS</div>
+  <div class="hero-content">
+    <div class="hero-label"
+         data-de="Freelance Webdesigner · Heidelberg · Mannheim"
+         data-en="Freelance Web Designer · Heidelberg · Mannheim">Freelance Webdesigner · Heidelberg · Mannheim</div>
+    <h1 data-de="Sauberes Design,<br/>das <em>wirklich</em><br/>funktioniert."
+        data-en="Websites that<br/>look <em>great</em><br/>& just work.">Sauberes Design,<br/>das <em>wirklich</em><br/>funktioniert.</h1>
+    <p class="hero-sub"
+       data-de="Mein Name ist Torsten Reddies. Ich gestalte responsive Websites mit besonderem Fokus auf CSS – von der neuen Site bis zum Relaunch, von WordPress bis zum individuellen CSS-Projekt. In den letzten Jahren habe ich außerdem verschiedene KI-Tools in meinen Workflow integriert."
+       data-en="Hey, I'm Torsten — freelance web designer based in Heidelberg & Mannheim. I make websites that look good, load fast and don't fall apart. CSS is kind of my thing. In the last years I have also included various AI tools into my workflow.">Mein Name ist Torsten Reddies. Ich gestalte responsive Websites mit besonderem Fokus auf CSS – von der neuen Site bis zum Relaunch, von WordPress bis zum individuellen CSS-Projekt. In den letzten Jahren habe ich außerdem verschiedene KI-Tools in meinen Workflow integriert.</p>
+    <div class="hero-cta">
+      <a href="#contact" class="btn btn-primary" data-de="Kontakt aufnehmen →" data-en="Let's work together →">Kontakt aufnehmen →</a>
+      <a href="#info"    class="btn btn-outline"  data-de="Mehr erfahren"       data-en="Tell me more">Mehr erfahren</a>
+    </div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker-wrap" aria-hidden="true">
+  <div class="ticker-track" id="tickerTrack"></div>
+</div>
+
+<!-- ABOUT -->
+<section id="info">
+  <div class="about-grid">
+    <div class="about-img-wrap reveal">
+      <img src="https://www.torsten-reddies.com/img/Screenshot_20250621_215426_Gallery2.jpg"
+           alt="Torsten Reddies"
+           onerror="this.style.background='#1c1c1c';this.removeAttribute('src')" />
+    </div>
+    <div class="about-text reveal" style="transition-delay:0.12s">
+      <div class="section-label" data-de="Über mich" data-en="About me">Über mich</div>
+      <h2 class="section-heading"
+          data-de="Hallo und herzlich willkommen!"
+          data-en="Hi! Nice to meet you.">Hallo und herzlich willkommen!</h2>
+      <p data-de="Ich bin Torsten Reddies – freiberuflicher Webdesigner mit dem Fokus auf sauberem, responsivem Design. Ob neue Website, Relaunch oder Hilfe bei WordPress und CSS – ich unterstütze Sie zuverlässig und unkompliziert."
+         data-en="I am Torsten Reddies – a freelance web designer focused on clean, responsive design. Whether you need a new website, a relaunch, or support with WordPress and CSS – I am here to help, reliably and straightforwardly.">Ich bin Torsten Reddies – freiberuflicher Webdesigner mit dem Fokus auf sauberem, responsivem Design. Ob neue Website, Relaunch oder Hilfe bei WordPress und CSS – ich unterstütze Sie zuverlässig und unkompliziert.</p>
+      <p data-de="Mein Schwerpunkt liegt auf dem Thema <strong style='color:var(--text);font-weight:500'>Cascading Style Sheets (CSS)</strong> – von modernen Layouts über Animationen bis hin zu komplexen Responsive-Designs."
+         data-en="My main focus is <strong style='color:var(--text);font-weight:500'>Cascading Style Sheets (CSS)</strong> – from modern layouts and animations through to complex responsive designs.">Mein Schwerpunkt liegt auf dem Thema <strong style="color:var(--text);font-weight:500">Cascading Style Sheets (CSS)</strong> – von modernen Layouts über Animationen bis hin zu komplexen Responsive-Designs.</p>
+      <p data-de="Schreiben Sie mir – ich freue mich auf den Austausch!"
+         data-en="Feel free to get in touch – I look forward to hearing from you!">Schreiben Sie mir – ich freue mich auf den Austausch!</p>
+      <a href="#contact" class="btn btn-outline" style="margin-top:1.5rem"
+         data-de="Jetzt schreiben →" data-en="Get in touch →">Jetzt schreiben →</a>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="skills-inner">
+    <div class="section-label reveal" data-de="Expertise" data-en="Expertise">Expertise</div>
+    <h2 class="section-heading reveal" style="transition-delay:.08s"
+        data-de="Was ich mitbringe." data-en="My toolkit.">Was ich mitbringe.</h2>
+    <div class="skills-grid">
+      <div class="skill-card reveal" style="transition-delay:.05s">
+        <span class="skill-icon">{}</span>
+        <div class="skill-name">CSS</div>
+        <div class="skill-desc"
+             data-de="Modernes Layout, Custom Properties, Animationen & Responsive Design"
+             data-en="Modern layouts, custom properties, animations & responsive design">Modernes Layout, Custom Properties, Animationen & Responsive Design</div>
+      </div>
+      <div class="skill-card reveal" style="transition-delay:.1s">
+        <span class="skill-icon">&lt;/&gt;</span>
+        <div class="skill-name">HTML</div>
+        <div class="skill-desc"
+             data-de="Semantisches, barrierefreies Markup für solide Grundlagen"
+             data-en="Semantic, accessible markup for rock-solid foundations">Semantisches, barrierefreies Markup für solide Grundlagen</div>
+      </div>
+      <div class="skill-card reveal" style="transition-delay:.15s">
+        <span class="skill-icon">JS</span>
+        <div class="skill-name">JavaScript</div>
+        <div class="skill-desc"
+             data-de="Vanilla JS für interaktive Komponenten ohne Framework-Overhead"
+             data-en="Vanilla JS for interactive components without framework overhead">Vanilla JS für interaktive Komponenten ohne Framework-Overhead</div>
+      </div>
+      <div class="skill-card reveal" style="transition-delay:.2s">
+        <span class="skill-icon">⚛</span>
+        <div class="skill-name">React</div>
+        <div class="skill-desc"
+             data-de="Komponentenbasierte UIs für dynamische Webanwendungen"
+             data-en="Component-based UIs for dynamic web applications">Komponentenbasierte UIs für dynamische Webanwendungen</div>
+      </div>
+      <div class="skill-card reveal" style="transition-delay:.25s">
+        <span class="skill-icon">WP</span>
+        <div class="skill-name">WordPress</div>
+        <div class="skill-desc"
+             data-de="Theme-Entwicklung, Anpassung & Support für CMS-basierte Projekte"
+             data-en="Theme development, customisation & support for CMS-based projects">Theme-Entwicklung, Anpassung & Support für CMS-basierte Projekte</div>
+      </div>
+      <div class="skill-card reveal" style="transition-delay:.3s">
+        <span class="skill-icon">WF</span>
+        <div class="skill-name">Webflow</div>
+        <div class="skill-desc"
+             data-de="Visuelles Web-Development für professionelle Sites ohne Code-Overhead"
+             data-en="Visual web development for professional sites without code overhead">Visuelles Web-Development für professionelle Sites ohne Code-Overhead</div>
+      </div>
+      <div class="skill-card reveal" style="transition-delay:.35s">
+        <span class="skill-icon">AI</span>
+        <div class="skill-name">AI Tools</div>
+        <div class="skill-desc"
+             data-de="Gezielter Einsatz von KI-Tools zur Beschleunigung von Design- und Entwicklungsprozessen"
+             data-en="Strategic use of AI tools to accelerate design and development workflows">Gezielter Einsatz von KI-Tools zur Beschleunigung von Design- und Entwicklungsprozessen</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="services-inner">
+    <div class="section-label reveal" data-de="Leistungen" data-en="Services">Leistungen</div>
+    <h2 class="section-heading reveal" style="transition-delay:.08s"
+        data-de="Was ich für Sie tue." data-en="How I can help.">Was ich für Sie tue.</h2>
+    <div class="services-list reveal" style="transition-delay:.15s">
+      <div class="service-row">
+        <span class="service-name" data-de="Responsive Webdesign"          data-en="Responsive Web Design">Responsive Webdesign</span>
+        <span class="service-tag"  data-de="Design"                        data-en="Design">Design</span>
+        <span class="service-arrow">→</span>
+      </div>
+      <div class="service-row">
+        <span class="service-name" data-de="Website Relaunch"              data-en="Website Relaunch">Website Relaunch</span>
+        <span class="service-tag"  data-de="Konzept"                       data-en="Concept">Konzept</span>
+        <span class="service-arrow">→</span>
+      </div>
+      <div class="service-row">
+        <span class="service-name" data-de="CSS-Entwicklung & Refactoring" data-en="CSS Development & Refactoring">CSS-Entwicklung & Refactoring</span>
+        <span class="service-tag"  data-de="Code"                          data-en="Code">Code</span>
+        <span class="service-arrow">→</span>
+      </div>
+      <div class="service-row">
+        <span class="service-name" data-de="WordPress Hilfe & Support"     data-en="WordPress Help & Support">WordPress Hilfe & Support</span>
+        <span class="service-tag"  data-de="Support"                       data-en="Support">Support</span>
+        <span class="service-arrow">→</span>
+      </div>
+      <div class="service-row">
+        <span class="service-name" data-de="Site Review & Analyse"         data-en="Site Review & Analysis">Site Review & Analyse</span>
+        <span class="service-tag"  data-de="Beratung"                      data-en="Consulting">Beratung</span>
+        <span class="service-arrow">→</span>
+      </div>
+      <div class="service-row">
+        <span class="service-name" data-de="Laufende Website-Betreuung"    data-en="Ongoing Website Maintenance">Laufende Website-Betreuung</span>
+        <span class="service-tag"  data-de="Ongoing"                       data-en="Ongoing">Ongoing</span>
+        <span class="service-arrow">→</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-inner">
+    <div class="section-label reveal" data-de="Kontakt" data-en="Contact">Kontakt</div>
+    <h2 class="section-heading reveal" style="transition-delay:.08s"
+        data-de="Haben Sie ein Projekt?<br/>Lassen Sie uns reden."
+        data-en="Need help with your project?<br/>Let's talk.">Haben Sie ein Projekt?<br/>Lassen Sie uns reden.</h2>
+    <a class="contact-email reveal" href="mailto:kontakt@torsten-reddies.com" style="transition-delay:.15s">
+      kontakt@torsten-reddies.com
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-top">
+    <span class="foot-left">© 2026 Torsten Reddies</span>
+  </div>
+  <div class="foot-legal">
+    <a id="linkImpressum"
+       data-de-href="https://www.torsten-reddies.com/impressum.html"
+       data-en-href="https://www.torsten-reddies.com/impressum_en.html"
+       href="https://www.torsten-reddies.com/impressum.html"
+       data-de="Impressum" data-en="Imprint">Impressum</a>
+    <a id="linkDatenschutz"
+       data-de-href="https://www.torsten-reddies.com/Datenschutzerklaerung.html"
+       data-en-href="https://www.torsten-reddies.com/Datenschutzerklaerung_en.html"
+       href="https://www.torsten-reddies.com/Datenschutzerklaerung.html"
+       data-de="Datenschutzerklärung" data-en="Privacy Policy">Datenschutzerklärung</a>
+    <a href="javascript:void(0)" onclick="typeof UC_UI!=='undefined'&&UC_UI.showSecondLayer()"
+       data-de="Cookie Einstellungen" data-en="Cookie Settings">Cookie Einstellungen</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
